@@ -1,0 +1,29 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background: #050505;
+    font-family: sans-serif;
+}
+
+h1 {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1.2rem;
+    pointer-events: none;
+}
+
+#ui-overlay {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: #00ffcc;
+    font-family: monospace;
+    font-size: 1rem;
+    pointer-events: none;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #00ffcc;
+}
